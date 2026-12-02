@@ -1,0 +1,13 @@
+val tabla = findViewById<TableLayout>(R.id.tableLayout)
+
+for (i in 1..4) {
+    val fila = TableRow(this)
+
+    val texto = TextView(this)
+    texto.text = "Fila$i"
+    texto.textSize = 16f
+    texto.setPadding(10, 10, 10, 10)
+
+    fila.addView(texto)
+    tabla.addView(fila)
+}
